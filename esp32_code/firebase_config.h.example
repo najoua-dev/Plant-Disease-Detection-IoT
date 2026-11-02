@@ -1,0 +1,11 @@
+#pragma once
+
+// Copiez ce fichier sous le nom firebase_config.h et remplacez les exemples.
+// Ne publiez jamais firebase_config.h ni le mot de passe de l'appareil.
+// Créez un compte Firebase Authentication dédié à l'appareil et limitez ses
+// accès avec les règles Realtime Database de votre projet.
+
+#define FIREBASE_API_KEY "YOUR_FIREBASE_CLIENT_API_KEY"
+#define FIREBASE_DATABASE_URL "https://YOUR_FIREBASE_PROJECT_ID-default-rtdb.YOUR_REGION.firebasedatabase.app/"
+#define FIREBASE_USER_EMAIL "YOUR_DEVICE_ACCOUNT_EMAIL"
+#define FIREBASE_USER_PASSWORD "YOUR_DEVICE_ACCOUNT_PASSWORD"
